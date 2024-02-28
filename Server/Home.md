@@ -34,7 +34,7 @@ The scoreboard should also be able to give **hints** for **checks** with a negat
 
 ### Simple Admin Interface
 
-There should be a simple admin iterface that is likely best 
+There should be a simple admin interface that allows for configuring the required information for scoring. This should be accomplished via laravel nova so that there is no effort put in on the interface design but more-so put into 
 
 
 
