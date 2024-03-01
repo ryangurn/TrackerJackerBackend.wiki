@@ -9,10 +9,8 @@
 * competition_id
 * number (integer)
   * An auto incrementing number for the round. First round is 1, second is 2, .... 
-
 * level (string)
   * Backed enum that stores levels that can be used when Tiered Rounds are enabled.
-
 * start_date (date)
   * The date when scoring will start, before this date nothing will be scored. 
   * We will open the round at midnight UTC on the start date.
@@ -22,7 +20,6 @@
   * We will close the round at midnight UTC on the end date.
 * active_override (bool)
   * There might be a need to force a round to be active, outside the normal start and end_date. This override will be provided for admin support to "activate" a round without modifying the dates.
-
 
 ### Calculated
 

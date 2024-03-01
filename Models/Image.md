@@ -13,12 +13,10 @@
 * version_id
 * name
   * Name of the image as it should be displayed to the competitors.
-
 * description
   * Description to share with competitors.
 * disk
   * Disk configured in laravel `filesystem.php` config where the image will be located.
-
 * path
   * Path within the disk that the image is stored. **Only allow zips to be uploaded.**
 * password

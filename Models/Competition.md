@@ -8,7 +8,6 @@
   * Unique identifier for the competition
 * uuid
   * Unique identifier for the competition that is safe to display to the end user.
-
 * name (varchar(255))
   * The name of the competition
 * description (text)
